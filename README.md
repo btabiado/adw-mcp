@@ -2,7 +2,7 @@
 
 **Economic, market and geo-health intelligence for AI agents, as Model Context Protocol tools.**
 
-AlpineDataWorks gives any MCP client (Claude Code, Cursor, VS Code, Windsurf, ChatGPT and others) **322 tools** over **315 scored intelligence indices** plus a worldwide API catalog lookup. Each answer is a 0–100 score with its drivers, confidence, freshness and source lineage, computed from public, authoritative data (FRED, Census, BLS, BEA, EIA, USGS, NOAA, openFDA, CDC PLACES, EPA and more).
+AlpineDataWorks gives any MCP client (Claude Code, Cursor, VS Code, Windsurf, ChatGPT and others) **334 tools** over **323 scored intelligence indices** plus a worldwide API catalog lookup. Each answer is a 0–100 score with its drivers, confidence, freshness and source lineage, computed from public, authoritative data (FRED, Census, BLS, BEA, EIA, USGS, NOAA, openFDA, CDC PLACES, EPA and more).
 
 It is a **hosted, remote server**: there is nothing to install or run.
 
@@ -76,7 +76,7 @@ Then, from your agent:
 
 ## What you get
 
-**322 tools = 315 index tools + 4 utilities + 3 catalog lookup tools** (`adw.catalog_search`, `adw.catalog_get`, and the free, keyless `adw.catalog_stats` over the worldwide master catalog of ~93k APIs, data portals, services and MCP servers: 93,038 records as of 2026-11-22).
+**334 tools = 323 index tools (316 `adw.adw_NNN` + 7 geo-health lookups) + 5 utilities + 6 catalog tools** (`adw.catalog_search`, `adw.catalog_get`, the free, keyless `adw.catalog_stats`, and `adw.catalog_follow` / `adw.catalog_unfollow` / `adw.catalog_follows` on paid catalog plans) over the worldwide master catalog of 100,000+ APIs, data portals, services and MCP servers (101,685 records as of 2026-12-05).
 
 | Domain | Examples |
 |---|---|
@@ -89,14 +89,17 @@ Utilities and dedicated tools:
 | Tool | What it does | Annotation |
 |---|---|---|
 | `adw.catalog` | Lists every index and the tool to call. Start here. | read-only |
+| `adw.products` | Lists every intelligence product (id, name, domain, grain, tiers, tool name); names only, no scores | read-only |
 | `adw.sample` | A free sample intelligence object, no key needed | read-only |
 | `adw.adw_NNN` | One tool per index, e.g. `adw.adw_001` | read-only |
 | `adw.health_risk`, `adw.county_*`, `adw.obesity_risk`, `adw.air_quality_risk` | Geo-health lookups by ZIP, city or county | read-only |
 | `adw.feedback` | Lets an agent send feedback about the data | write (additive) |
 | `adw.alerts` | List, follow or unfollow score alerts on your own account | write (unfollow deletes a follow) |
-| `adw.catalog_search` | Search the worldwide master catalog (~93k APIs, data portals, services and MCP servers) by words and filters. 1 credit per call; needs your own free account key (the demo key is not accepted) | read-only |
+| `adw.catalog_search` | Search the worldwide master catalog (100,000+ APIs, data portals, services and MCP servers) by words and filters. 1 credit per call; needs your own free account key (the demo key is not accepted) | read-only |
 | `adw.catalog_get` | The full record for one catalog id. 1 credit per call; needs your own free account key (the demo key is not accepted) | read-only |
 | `adw.catalog_stats` | Catalog counts by kind, access class and status. Free, no key needed | read-only |
+| `adw.catalog_follow`, `adw.catalog_follows` | Follow a catalog source for the daily alerts email, and list what you follow (paid catalog plans) | write (additive) / read-only |
+| `adw.catalog_unfollow` | Stop following a catalog source (paid catalog plans) | write (deletes a follow) |
 
 Every tool has a `title` and MCP safety annotations (`readOnlyHint`, plus `destructiveHint` on the write tools), so clients can auto-approve the read-only ones.
 
@@ -104,7 +107,7 @@ Every tool has a `title` and MCP safety annotations (`readOnlyHint`, plus `destr
 
 ## Pricing and credits
 
-One credit model across all 315 indices, on REST and MCP alike. Full details: https://alpinedataworks.com/pricing
+One credit model across all 323 indices, on REST and MCP alike. Full details: https://alpinedataworks.com/pricing
 
 - **Free account**: API key once you confirm your email, **1,000 free credits** (about 333 standard calls), no card. Caps: 1,000 requests a day, 3,000 a month.
 - **Pay as you go**: top up from $10 (up to $2,000) at 12–15 credits per $1. Credits never expire.
