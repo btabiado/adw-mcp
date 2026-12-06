@@ -2,7 +2,7 @@
 
 **Economic, market and geo-health intelligence for AI agents, as Model Context Protocol tools.**
 
-AlpineDataWorks gives any MCP client (Claude Code, Cursor, VS Code, Windsurf, ChatGPT and others) **439 tools** over **428 scored intelligence indices** plus a worldwide API catalog lookup. Each answer is a 0–100 score with its drivers, confidence, freshness and source lineage, computed from public, authoritative data (FRED, Census, BLS, BEA, EIA, USGS, NOAA, openFDA, CDC PLACES, EPA and more).
+AlpineDataWorks gives any MCP client (Claude Code, Cursor, VS Code, Windsurf, ChatGPT and others) **436 tools** over **425 scored intelligence indices** plus a worldwide API catalog lookup. Each answer is a 0–100 score with its drivers, confidence, freshness and source lineage, computed from public, authoritative data (FRED, Census, BLS, BEA, EIA, USGS, NOAA, openFDA, CDC PLACES, EPA and more).
 
 It is a **hosted, remote server**: there is nothing to install or run.
 
@@ -70,13 +70,13 @@ Then, from your agent:
 2. **Query**: call the tool for the index you want, for example `adw.adw_001` (Crypto Market Sentiment & Volatility Index) or `adw.health_risk` with a ZIP.
 3. **Go further**: replace `adw_free_demo` with your own key for your own limits and credits.
 
-`tools/list`, `adw.sample` and `adw.catalog_stats` work with no key at all. Claude.ai and Claude Desktop custom connectors need OAuth sign-in, which is not switched on yet; use Claude Code or another client that can send a header in the meantime.
+Claude.ai and Claude Desktop connect with OAuth sign-in (live since 2026-12-05): add the endpoint as a custom connector and sign in. Other clients send a key in `Authorization: Bearer`; the shared demo key above works for trying it.
 
 ---
 
 ## What you get
 
-**439 tools = 428 index tools (421 `adw.adw_NNN` + 7 geo-health lookups) + 5 utilities + 6 catalog tools** (`adw.catalog_search`, `adw.catalog_get`, the free, keyless `adw.catalog_stats`, and `adw.catalog_follow` / `adw.catalog_unfollow` / `adw.catalog_follows` on paid catalog plans) over the worldwide master catalog of 100,000+ APIs, data portals, services and MCP servers (101,685 records as of 2026-12-05).
+**436 tools = 425 index tools (418 `adw.adw_NNN` + 7 geo-health lookups) + 5 utilities + 6 catalog tools** (`adw.catalog_search`, `adw.catalog_get`, the free, keyless `adw.catalog_stats`, and `adw.catalog_follow` / `adw.catalog_unfollow` / `adw.catalog_follows` on paid catalog plans) over the worldwide master catalog of 100,000+ APIs, data portals, services and MCP servers (101,368 records as of 2026-12-06).
 
 | Domain | Examples |
 |---|---|
