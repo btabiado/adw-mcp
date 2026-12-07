@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "epa-air-quality-olyport": { "type": "http", "url": "https://mcp.olyport.com/epa/mcp" },
+    "epa-aqs-pipeworx": { "type": "http", "url": "https://gateway.pipeworx.io/epa-aqs/mcp" },
+    "airnow-pipeworx": { "type": "http", "url": "https://gateway.pipeworx.io/airnow/mcp" },
+    "airquality-pipeworx": { "type": "http", "url": "https://gateway.pipeworx.io/airquality/mcp" },
+    "waqi-pipeworx": { "type": "http", "url": "https://gateway.pipeworx.io/waqi/mcp" },
+    "china-air-quality-pipeworx": { "type": "http", "url": "https://gateway.pipeworx.io/china-air-quality/mcp" },
+    "luchtmeetnet-pipeworx": { "type": "http", "url": "https://gateway.pipeworx.io/luchtmeetnet/mcp" },
+    "open-meteo-pipeworx": { "type": "http", "url": "https://gateway.pipeworx.io/open-meteo/mcp" },
+    "uk-defra-air-quality": { "type": "http", "url": "https://ukdata.reliness.co.uk/mcp/air-quality" },
+    "canada-aqhi": { "type": "http", "url": "https://ca-air-quality-mcp.donniertf.workers.dev/mcp" },
+    "nsw-air-quality": { "type": "http", "url": "https://au-air-quality-nsw-mcp.donniertf.workers.dev/mcp" },
+    "atmy-air-quality": { "type": "http", "url": "https://api.atmy.ai/mcp" },
+    "hermes-air-quality": { "type": "http", "url": "https://hermes.southlondonscientific.com/mcp" },
+    "ambee": { "type": "http", "url": "https://api-mcp-server.ambeedata.com/mcp" }
+  }
+}
