@@ -3,7 +3,7 @@
   "name": "com.alpinedataworks/adw-intelligence-server",
   "title": "AlpineDataWorks Intelligence Server",
   "description": "Economic, market & US geo-health intelligence: 458 data products as 472 MCP tools. Free sign-in.",
-  "version": "0.3.14",
+  "version": "0.3.15",
   "websiteUrl": "https://alpinedataworks.com/docs",
   "repository": {
     "url": "https://github.com/btabiado/adw-mcp",
@@ -22,7 +22,7 @@
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://api.alpinedataworks.com/mcp",
+      "url": "https://api.alpinedataworks.com/mcp?from=registry",
       "headers": [
         {
           "name": "Authorization",
