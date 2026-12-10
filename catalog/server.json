@@ -1,0 +1,35 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.alpinedataworks/master-source-catalog",
+  "title": "AlpineDataWorks Master Source Catalog",
+  "description": "Find 100,000+ data APIs, open-data portals, services and MCP servers: access, status and schemas.",
+  "version": "0.1.2",
+  "websiteUrl": "https://catalog.alpinedataworks.com",
+  "icons": [
+    {
+      "src": "https://alpinedataworks.com/favicon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "256x256"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://catalog.alpinedataworks.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional. With no key: 5 calls a day per IP address, or 10 a day per Claude conversation; at the limit your MCP app will offer free sign-in (Google or email) for 25 a day. Or use your own key as 'Bearer adwc_...': a free key (25 a day) from https://api.alpinedataworks.com/signup, or a paid plan for more. catalog_stats needs no key.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://catalog.alpinedataworks.com/oauth/mcp"
+    }
+  ]
+}

@@ -2,14 +2,14 @@
 
 **Economic, market and geo-health intelligence for AI agents, as Model Context Protocol tools.**
 
-AlpineDataWorks gives any MCP client (Claude Code, Cursor, VS Code, Windsurf, ChatGPT and others) **436 tools** over **425 scored intelligence indices** plus a worldwide API catalog lookup. Each answer is a 0–100 score with its drivers, confidence, freshness and source lineage, computed from public, authoritative data (FRED, Census, BLS, BEA, EIA, USGS, NOAA, openFDA, CDC PLACES, EPA and more).
+AlpineDataWorks gives any MCP client (Claude Code, Cursor, VS Code, Windsurf, ChatGPT and others) **472 tools** over **458 scored intelligence products** plus a worldwide API catalog lookup. Each answer is a 0–100 score with its drivers, confidence, freshness and source lineage, computed from public, authoritative data (FRED, Census, BLS, BEA, EIA, USGS, NOAA, openFDA, CDC PLACES, EPA and more).
 
 It is a **hosted, remote server**: there is nothing to install or run.
 
 | | |
 |---|---|
 | **Endpoint** | `https://api.alpinedataworks.com/mcp` (Streamable HTTP) |
-| **Auth** | `Authorization: Bearer <api key>` |
+| **Auth** | Free sign-in (OAuth, Google or email) in Claude and other MCP apps, or `Authorization: Bearer <api key>` |
 | **Free demo key** | `adw_free_demo` (shared, rate-limited; not accepted by `adw.catalog_search` or `adw.catalog_get`) |
 | **Free account key** | https://api.alpinedataworks.com/signup (1,000 free credits, no card) |
 | **Registry name** | `com.alpinedataworks/adw-intelligence-server` ([Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=com.alpinedataworks)) |
@@ -76,7 +76,7 @@ Claude.ai and Claude Desktop connect with OAuth sign-in (live since 2026-12-05):
 
 ## What you get
 
-**436 tools = 425 index tools (418 `adw.adw_NNN` + 7 geo-health lookups) + 5 utilities + 6 catalog tools** (`adw.catalog_search`, `adw.catalog_get`, the free, keyless `adw.catalog_stats`, and `adw.catalog_follow` / `adw.catalog_unfollow` / `adw.catalog_follows` on paid catalog plans) over the worldwide master catalog of 100,000+ APIs, data portals, services and MCP servers (101,368 records as of 2026-12-06).
+**472 tools = 458 product tools (451 `adw.adw_NNN` + 7 geo-health lookups) + 8 utilities + 6 catalog tools** (`adw.catalog_search`, `adw.catalog_get`, the free, keyless `adw.catalog_stats`, and `adw.catalog_follow` / `adw.catalog_unfollow` / `adw.catalog_follows` on paid catalog plans) over the worldwide master catalog of 100,000+ APIs, data portals, services and MCP servers (101,393 records as of 2026-12-10).
 
 | Domain | Examples |
 |---|---|
@@ -93,6 +93,8 @@ Utilities and dedicated tools:
 | `adw.sample` | A free sample intelligence object, no key needed | read-only |
 | `adw.adw_NNN` | One tool per index, e.g. `adw.adw_001` | read-only |
 | `adw.health_risk`, `adw.county_*`, `adw.obesity_risk`, `adw.air_quality_risk` | Geo-health lookups by ZIP, city or county | read-only |
+| `adw.vendor_search`, `adw.vendor_get` | Search the AI & data vendor list (about 1,300 vendors) and get one vendor's details. Free with any key | read-only |
+| `adw.community_health_report` | Community Health Report data for a US ZIP, city or state (paid add-on); writes only when you ask for a share link | write (additive) |
 | `adw.feedback` | Lets an agent send feedback about the data | write (additive) |
 | `adw.alerts` | List, follow or unfollow score alerts on your own account | write (unfollow deletes a follow) |
 | `adw.catalog_search` | Search the worldwide master catalog (100,000+ APIs, data portals, services and MCP servers) by words and filters. 1 credit per call; needs your own free account key (the demo key is not accepted) | read-only |
@@ -107,7 +109,7 @@ Every tool has a `title` and MCP safety annotations (`readOnlyHint`, plus `destr
 
 ## Pricing and credits
 
-One credit model across all 323 indices, on REST and MCP alike. Full details: https://alpinedataworks.com/pricing
+One credit model across all 458 products, on REST and MCP alike. Full details: https://alpinedataworks.com/pricing
 
 - **Free account**: API key once you confirm your email, **1,000 free credits** (about 333 standard calls), no card. Caps: 1,000 requests a day, 3,000 a month.
 - **Pay as you go**: top up from $10 (up to $2,000) at 12–15 credits per $1. Credits never expire.
