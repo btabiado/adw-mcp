@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.alpinedataworks/adw-intelligence-server",
   "title": "AlpineDataWorks Intelligence Server",
-  "description": "Economic, market & US geo-health intelligence plus a worldwide API catalog, as 439 MCP tools.",
-  "version": "0.3.13",
+  "description": "Economic, market & US geo-health intelligence: 458 data products as 472 MCP tools. Free sign-in.",
+  "version": "0.3.14",
   "websiteUrl": "https://alpinedataworks.com/docs",
   "repository": {
     "url": "https://github.com/btabiado/adw-mcp",
@@ -14,7 +14,9 @@
     {
       "src": "https://alpinedataworks.com/favicon.png",
       "mimeType": "image/png",
-      "sizes": ["256x256"]
+      "sizes": [
+        "256x256"
+      ]
     }
   ],
   "remotes": [
@@ -24,18 +26,9 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "Your AlpineDataWorks API key as a Bearer token. Try the shared, rate-limited demo key adw_free_demo, or get a free key (1,000 credits) at https://api.alpinedataworks.com/signup. tools/list, adw.sample and adw.catalog_stats work without a key. The demo key is not accepted by adw.catalog_search or adw.catalog_get (1 credit per call with your own key).",
-          "value": "Bearer {api_key}",
-          "isRequired": true,
-          "isSecret": true,
-          "variables": {
-            "api_key": {
-              "description": "AlpineDataWorks API key (starts with adw_). Demo: adw_free_demo",
-              "placeholder": "adw_free_demo",
-              "isRequired": true,
-              "isSecret": true
-            }
-          }
+          "description": "Optional. Leave it empty and your MCP app (Claude and others) will offer free sign-in with Google or email. Or use your own API key as 'Bearer adw_...' from https://api.alpinedataworks.com/signup. tools/list works without either.",
+          "isRequired": false,
+          "isSecret": true
         }
       ]
     }
