@@ -1,15 +1,15 @@
 # Publishing to the Official MCP Registry
 
-This repo holds both listings:
+This repo holds both listings. Both use the tracked address `?from=registry`, so calls that come from the registry are counted on their own (same server, same sign-in):
 
-- `server.json`: `com.alpinedataworks/adw-intelligence-server` 0.3.14 (api.alpinedataworks.com/mcp)
-- `catalog/server.json`: `com.alpinedataworks/master-source-catalog` 0.1.2 (catalog.alpinedataworks.com)
+- `server.json`: `com.alpinedataworks/adw-intelligence-server` 0.3.15 (api.alpinedataworks.com/mcp)
+- `catalog/server.json`: `com.alpinedataworks/master-source-catalog` 0.1.3 (catalog.alpinedataworks.com)
 
 Published versions can't be changed. Bump the version for every republish.
 
 ## Before you start
 
-1. Deploy the adw-api change (version 0.3.14) and the adw-catalog change (version 0.1.2).
+1. Deploy the adw-api change (version 0.3.15) and the adw-catalog change (version 0.1.3).
 2. Check both servers report the new versions:
    ```bash
    curl -s https://api.alpinedataworks.com/.well-known/mcp.json | grep -o '"version":"[^"]*"' | head -1
