@@ -1,6 +1,6 @@
 # AlpineDataWorks Intelligence — MCP Server
 
-[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/btabiado/adw-mcp)
+Intelligence server: [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/btabiado/adw-mcp) · Master Source Catalog: [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/catalog-alpinedataworks-com)
 
 **Economic, market and geo-health intelligence for AI agents, as Model Context Protocol tools.**
 
