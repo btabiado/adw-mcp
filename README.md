@@ -1,5 +1,7 @@
 # AlpineDataWorks Intelligence — MCP Server
 
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/btabiado/adw-mcp)
+
 **Economic, market and geo-health intelligence for AI agents, as Model Context Protocol tools.**
 
 AlpineDataWorks gives any MCP client (Claude Code, Cursor, VS Code, Windsurf, ChatGPT and others) **472 tools** over **458 scored intelligence products** plus a worldwide API catalog lookup. Each answer is a 0–100 score with its drivers, confidence, freshness and source lineage, computed from public, authoritative data (FRED, Census, BLS, BEA, EIA, USGS, NOAA, openFDA, CDC PLACES, EPA and more).
