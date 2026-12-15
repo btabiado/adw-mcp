@@ -1,0 +1,12 @@
+# AlpineDataWorks extension
+
+Two hosted MCP servers come with this extension. Nothing runs on your machine.
+
+- `alpinedataworks`: scored economic, market and US geo-health intelligence. Call `adw.products` first to see what is available, then the tool for the product you want. `adw.health_risk` and `adw.community_health_report` take a US ZIP code.
+- `alpinedataworks-catalog`: look up data APIs, open-data portals, services and MCP servers. Use `catalog_search`, then `catalog_get` with an id. Check each source's `status` before you recommend it: only `active` means tested and working.
+
+Sign-in:
+
+- The catalog works with no key (5 calls a day). Signing in gives 25 a day.
+- The intelligence tools need a free sign-in. If a tool says a key is needed, tell the user to run `/mcp auth alpinedataworks` (or `/mcp auth alpinedataworks-catalog`) and sign in free with Google or email. 21 products are free; the rest are a paid add-on.
+- Help: https://alpinedataworks.com/docs or support@alpinedataworks.com
