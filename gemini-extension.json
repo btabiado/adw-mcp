@@ -1,0 +1,18 @@
+{
+  "name": "alpinedataworks",
+  "version": "0.1.0",
+  "description": "AlpineDataWorks for Gemini CLI: scored economic, market and US geo-health intelligence (starter set of 10 tools), plus the Master Source Catalog of 100,000+ data APIs, open-data portals and MCP servers. Hosted, nothing to run.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "alpinedataworks": {
+      "type": "http",
+      "url": "https://api.alpinedataworks.com/mcp?tools=starter&from=gemini",
+      "timeout": 60000
+    },
+    "alpinedataworks-catalog": {
+      "type": "http",
+      "url": "https://catalog.alpinedataworks.com/mcp?from=gemini",
+      "timeout": 60000
+    }
+  }
+}
