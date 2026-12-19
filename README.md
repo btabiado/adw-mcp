@@ -13,7 +13,7 @@ It is a **hosted, remote server**: there is nothing to install or run.
 | **Endpoint** | `https://api.alpinedataworks.com/mcp` (Streamable HTTP) |
 | **Auth** | Free sign-in (OAuth, Google or email) in Claude and other MCP apps, or `Authorization: Bearer <api key>` |
 | **Free key** | https://api.alpinedataworks.com/signup: your email is all it takes, no card |
-| **No key** | `tools/list` works without one; sign in or add a key to call the tools |
+| **No key** | 5 free calls a day, and `tools/list`; for more, sign in or add a free key |
 | **Registry name** | `com.alpinedataworks/adw-intelligence-server` ([Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=com.alpinedataworks)) |
 | **Docs** | https://alpinedataworks.com/docs |
 
@@ -121,8 +121,8 @@ Every tool has a `title` and MCP safety annotations (`readOnlyHint`, plus `destr
 
 No credits and no card. Everything starts with your email.
 
-- **Free key or free sign-in**: 25 Master Source Catalog calls a day (`adw.catalog_search`, `adw.catalog_get` and index pages together, up to 20 rows a page), the 13 free Data Intelligence products in full, and 10 GeoHealth calls a day.
-- **Without a key**: `tools/list`, `adw.sample` and `adw.catalog_stats`.
+- **No key**: 5 free calls a day, plus `tools/list`, `adw.sample` and `adw.catalog_stats`.
+- **For more, a free key or free sign-in** (your email, GitHub or Google): 25 Master Source Catalog calls a day (`adw.catalog_search`, `adw.catalog_get` and index pages together, up to 20 rows a page), the 23 free Data Intelligence products in full, and 10 GeoHealth calls a day.
 - **Paid**: catalog Monthly and Yearly plans give more catalog calls; the Data Intelligence products (and GeoHealth beyond the free calls) are a paid add-on to a catalog Yearly plan. Plans and prices are in your user hub: https://api.alpinedataworks.com/hub
 
 When a limit is reached the answer says so and says how to get more.
