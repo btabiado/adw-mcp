@@ -4,13 +4,14 @@ Intelligence server: [![Listed on mcpservers.org](https://mcpservers.org/badge.s
 
 **Economic, market and geo-health intelligence for AI agents, as Model Context Protocol tools.**
 
-AlpineDataWorks gives any MCP client (Claude Code, Cursor, VS Code, Windsurf, ChatGPT and others) **456 tools** over **442 scored intelligence products** plus a worldwide API catalog lookup. Each answer is a 0–100 score with its drivers, confidence, freshness and source lineage, computed from public, authoritative data (FRED, Census, BLS, BEA, EIA, USGS, NOAA, openFDA, CDC PLACES, EPA and more).
+AlpineDataWorks gives any MCP client (Claude Code, Cursor, VS Code, Windsurf, ChatGPT and others) **13 starter tools** that reach every one of its scored intelligence products (`adw.product` looks up any product by id), plus a worldwide API catalog lookup. The full list, one tool per product, is at `https://api.alpinedataworks.com/mcp?tools=full`. Each answer is a 0–100 score with its drivers, confidence, freshness and source lineage, computed from public, authoritative data (FRED, Census, BLS, BEA, EIA, USGS, NOAA, openFDA, CDC PLACES, EPA and more).
 
 It is a **hosted, remote server**: there is nothing to install or run.
 
 | | |
 |---|---|
-| **Endpoint** | `https://api.alpinedataworks.com/mcp` (Streamable HTTP) |
+| **Endpoint** | `https://api.alpinedataworks.com/mcp` (Streamable HTTP; 13 starter tools) |
+| **Full tool list** | `https://api.alpinedataworks.com/mcp?tools=full` (one tool per product; same key, sign-in and limits) |
 | **Auth** | Free sign-in (OAuth, Google or email) in Claude and other MCP apps, or `Authorization: Bearer <api key>` |
 | **Free key** | https://api.alpinedataworks.com/signup: your email is all it takes, no card |
 | **No key** | 5 free calls a day, and `tools/list`; for more, sign in or add a free key |
@@ -59,7 +60,7 @@ claude mcp add --transport http alpine-dataworks https://api.alpinedataworks.com
 }
 ```
 
-**Gemini CLI** (extension in this repo: both servers, with the 10-tool starter set)
+**Gemini CLI** (extension in this repo: both servers, with the 13 starter tools)
 
 ```bash
 gemini extensions install https://github.com/btabiado/adw-mcp
@@ -78,15 +79,15 @@ curl -s https://api.alpinedataworks.com/mcp \
 
 Then, from your agent:
 
-1. **Discover**: call `adw.catalog` to list every index with its id, name, domain, grain, tier and tool name.
-2. **Query**: call the tool for the index you want, for example `adw.adw_001` (Crypto Market Sentiment & Volatility Index) or `adw.health_risk` with a ZIP.
+1. **Discover**: call `adw.products` to list every product with its id, name, domain, grain and access.
+2. **Query**: call `adw.product` with the product id, for example `ADW-001` (Crypto Market Sentiment & Volatility Index), or `adw.health_risk` with a ZIP.
 3. **Go further**: the free products, catalog lookups and GeoHealth calls work on a free key; the rest of the Data Intelligence products are a paid add-on, turned on in your user hub.
 
 ---
 
 ## What you get
 
-**456 tools = 442 product tools (435 `adw.adw_NNN` + 7 geo-health lookups) + 8 utilities + 6 catalog tools** (`adw.catalog_search`, `adw.catalog_get`, the free, keyless `adw.catalog_stats`, and `adw.catalog_follow` / `adw.catalog_unfollow` / `adw.catalog_follows` on paid catalog plans) over the worldwide master catalog of 100,000+ APIs, data portals, services and MCP servers (101,393 records as of 2026-12-10).
+**13 starter tools** by default at `/mcp`: `adw.products`, `adw.product` (any product by id), `adw.health_risk`, `adw.community_health_report`, `adw.real_estate`, `adw.real_estate_report`, `adw.debt_board`, `adw.debt_kpi`, `adw.catalog_search`, `adw.catalog_get`, the free, keyless `adw.catalog_stats`, `adw.vendor_search` and `adw.vendor_get`. Every product is reachable through `adw.product`. `/mcp?tools=full` lists every tool, one per product (`adw.adw_NNN`) plus the geo-health, debt, real-estate, catalog-alert and utility tools; every tool name in it is callable from `/mcp` too. The catalog tools work over the worldwide master catalog of 100,000+ APIs, data portals, services and MCP servers.
 
 | Domain | Examples |
 |---|---|
@@ -94,14 +95,15 @@ Then, from your agent:
 | **Market** | Flow and positioning signals, ETF share-count drift, momentum and reversal composites, crypto market indices |
 | **Geo-health** | Health-risk index for any US ZIP (CDC PLACES, 40 measures); county cancer, drinking water, mortality, social determinants, obesity and air quality, across 32,520 ZCTAs, 29,923 cities and 3,143 counties |
 
-Utilities and dedicated tools:
+Utilities and dedicated tools (all callable from `/mcp`; the starter list shows the 13 above):
 
 | Tool | What it does | Annotation |
 |---|---|---|
-| `adw.catalog` | Lists every index and the tool to call. Start here. | read-only |
-| `adw.products` | Lists every intelligence product (id, name, domain, grain, tiers, tool name); names only, no scores | read-only |
+| `adw.catalog` | Lists every index and the tool to call | read-only |
+| `adw.products` | Lists every intelligence product (id, name, domain, grain, access, tool name); names only, no scores. Start here. | read-only |
+| `adw.product` | Any product by its id, e.g. `ADW-001` | read-only |
 | `adw.sample` | A free sample intelligence object, no key needed | read-only |
-| `adw.adw_NNN` | One tool per index, e.g. `adw.adw_001` | read-only |
+| `adw.adw_NNN` | One tool per index, e.g. `adw.adw_001` (listed at `/mcp?tools=full`) | read-only |
 | `adw.health_risk`, `adw.county_*`, `adw.obesity_risk`, `adw.air_quality_risk` | Geo-health lookups by ZIP, city or county | read-only |
 | `adw.vendor_search`, `adw.vendor_get` | Search the AI & data vendor list (about 1,300 vendors) and get one vendor's details. Free with any key | read-only |
 | `adw.community_health_report` | Community Health Report data for a US ZIP, city or state (paid add-on); writes only when you ask for a share link | write (additive) |
