@@ -153,6 +153,32 @@ This repository holds the public listing manifest and docs. The server itself is
 
 ---
 
+## Related MCP servers
+
+Other remote MCP servers for air quality data that were listed as keyless and tested working in the
+AlpineDataWorks Master Source Catalog (checks 22 Nov – 6 Dec 2026). They are run by third parties, not by
+AlpineDataWorks; we do not vouch for them. Check a server's current status in the catalog
+(https://alpinedataworks.com/catalog) before you add it to your client.
+
+```text
+epa-air-quality-olyport      https://mcp.olyport.com/epa/mcp
+epa-aqs-pipeworx             https://gateway.pipeworx.io/epa-aqs/mcp
+airnow-pipeworx              https://gateway.pipeworx.io/airnow/mcp
+airquality-pipeworx          https://gateway.pipeworx.io/airquality/mcp
+waqi-pipeworx                https://gateway.pipeworx.io/waqi/mcp
+china-air-quality-pipeworx   https://gateway.pipeworx.io/china-air-quality/mcp
+luchtmeetnet-pipeworx        https://gateway.pipeworx.io/luchtmeetnet/mcp
+open-meteo-pipeworx          https://gateway.pipeworx.io/open-meteo/mcp
+uk-defra-air-quality         https://ukdata.reliness.co.uk/mcp/air-quality
+canada-aqhi                  https://ca-air-quality-mcp.donniertf.workers.dev/mcp
+nsw-air-quality              https://au-air-quality-nsw-mcp.donniertf.workers.dev/mcp
+atmy-air-quality             https://api.atmy.ai/mcp
+hermes-air-quality           https://hermes.southlondonscientific.com/mcp
+ambee                        https://api-mcp-server.ambeedata.com/mcp
+```
+
+---
+
 ## Links and support
 
 - **Home**: https://alpinedataworks.com
