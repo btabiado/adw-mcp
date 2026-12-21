@@ -8,5 +8,5 @@ Two hosted MCP servers come with this extension. Nothing runs on your machine.
 Sign-in:
 
 - The catalog works with no key (5 calls a day). Signing in gives 25 a day.
-- The intelligence tools need a free sign-in. If a tool says a key is needed, tell the user to run `/mcp auth alpinedataworks` (or `/mcp auth alpinedataworks-catalog`) and sign in free with Google or email. 21 products are free; the rest are a paid add-on.
+- The intelligence tools need a free sign-in. If a tool says a key is needed, tell the user to run `/mcp auth alpinedataworks` (or `/mcp auth alpinedataworks-catalog`) and sign in free with Google or email. The free products are marked Free in `adw.products`; the rest are a paid add-on.
 - Help: https://alpinedataworks.com/docs or support@alpinedataworks.com

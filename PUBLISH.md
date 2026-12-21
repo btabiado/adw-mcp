@@ -2,14 +2,14 @@
 
 This repo holds both listings. Both use the tracked address `?from=registry`, so calls that come from the registry are counted on their own (same server, same sign-in):
 
-- `server.json`: `com.alpinedataworks/adw-intelligence-server` 0.3.15 (api.alpinedataworks.com/mcp)
-- `catalog/server.json`: `com.alpinedataworks/master-source-catalog` 0.1.3 (catalog.alpinedataworks.com)
+- `server.json`: `com.alpinedataworks/adw-intelligence-server` 0.3.16 (api.alpinedataworks.com/mcp). 0.3.15 is already published with the old "458 data products as 472 MCP tools" text; 0.3.16 carries the current one (13 starter tools by default, every product via `adw.product`).
+- `catalog/server.json`: `com.alpinedataworks/master-source-catalog` 0.1.3 (catalog.alpinedataworks.com). 0.1.3 is already published and unchanged: skip step 4 until `catalog/server.json` changes (then bump its version too).
 
 Published versions can't be changed. Bump the version for every republish.
 
 ## Before you start
 
-1. Deploy the adw-api change (version 0.3.15) and the adw-catalog change (version 0.1.3).
+1. Deploy the adw-api change that sets version 0.3.16 (`MCP_SERVER_VERSION` in `src/mcp.ts`, `API_VERSION` in `wrangler.toml`). The catalog already reports 0.1.3.
 2. Check both servers report the new versions:
    ```bash
    curl -s https://api.alpinedataworks.com/.well-known/mcp.json | grep -o '"version":"[^"]*"' | head -1
