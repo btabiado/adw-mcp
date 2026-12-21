@@ -3,7 +3,7 @@
   "name": "com.alpinedataworks/adw-intelligence-server",
   "title": "AlpineDataWorks Intelligence Server",
   "description": "Economic, market & US geo-health intelligence: 13 starter tools; every product via adw.product.",
-  "version": "0.3.15",
+  "version": "0.3.16",
   "websiteUrl": "https://alpinedataworks.com/docs",
   "repository": {
     "url": "https://github.com/btabiado/adw-mcp",
