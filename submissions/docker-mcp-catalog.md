@@ -1,6 +1,13 @@
 # Docker MCP Catalog: pull request to docker/mcp-registry
 
+> **CLOSED by Docker on 16 Dec 2026: do not follow these steps.**
+> The repository github.com/docker/mcp-registry was archived on 16 Dec 2026 and is read-only: it takes no fork-and-pull-request submissions. Docker's own documentation and hub.docker.com/mcp still point at it, and no replacement route was found (checked 1 Jan 2027).
+
 ## What to do
+
+**Nothing.** This placement is closed by Docker. Leave it until Docker publishes a new route; we re-check and rewrite this file then. The steps and texts below are kept for the record only.
+
+## For the record: the steps as written before the closure (do not follow)
 
 **Who:** the founder, on the **laptop**, in the browser, signed in to GitHub. No Docker, Go or Terminal needed: the three files are ready in [`../docker-mcp/servers/alpinedataworks-catalog/`](../docker-mcp/servers/alpinedataworks-catalog/).
 

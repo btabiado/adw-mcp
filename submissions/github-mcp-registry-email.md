@@ -2,14 +2,14 @@
 
 ## What to do
 
-**Who:** the founder, on the **laptop**, in the browser (Gmail or your usual mail), from your AlpineDataWorks address.
+**SENT on 1 Jan 2027** by the founder (GitHub request 186407). Nothing to do now.
 
-1. Open your mail and click **Compose** (Gmail) or **New message**.
-2. Copy **To**, **Subject** and **Body** from the three boxes below into the message.
-3. In the body, replace `[your name]` with your name.
-4. Click **Send**, then tell us it is sent, so the listing table can show it as pending.
+1. Wait for GitHub's reply in your mail. Do not send the email a second time.
+2. When a reply arrives, forward it to us or tell us what it says; quote request number 186407 in any answer.
 
-Why this address: GitHub's own article on the GitHub MCP Registry says to publish to the official MCP Registry first (done) and then email this address to ask for inclusion. VS Code and Copilot install from that registry.
+Where this route comes from: a GitHub blog post of 24 Oct 2025 says to publish to the official MCP Registry first (done) and then "email partnerships@github.com and request for your server to be included". The page github.com/mcp itself has no text on how to submit (checked 1 Jan 2027). VS Code and Copilot install from that registry.
+
+The text as sent, kept for the record:
 
 **To:**
 
