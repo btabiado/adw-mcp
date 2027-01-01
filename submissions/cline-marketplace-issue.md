@@ -13,6 +13,11 @@
 
 The test Cline asks for before you tick the first box: in Cline, give it only our `catalog/llms-install.md` (or `catalog/README.md`) and say "set up this MCP server"; it should add the server and `catalog_stats` should answer. If you do not have Cline (a VS Code extension), tell us and leave this placement for later: the box must not be ticked untested.
 
+Two things to know before you start (checked 1 Jan 2027):
+
+- The marketplace is open and the template's fields match the steps above. But Cline's README says nothing about remote (hosted) servers, so acceptance of ours is not assured.
+- The test needs Cline set up with an AI provider account first (Cline does not work until it is connected to one). Without that, the test cannot be run and the box must stay unticked.
+
 What Cline's template asks for (read 1 Jan 2027): repository URL, a 400×400 PNG logo, the two confirmations, and optional additional information. Cline reviews on community adoption, developer credibility, project maturity and security; they aim to answer within a couple of days.
 
 Note on the logo: `catalog/logo-400.png` was enlarged from our 256×256 icon. If you have the original logo file in a larger size, send it and we replace it.

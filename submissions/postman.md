@@ -4,13 +4,16 @@
 
 **Who:** the founder, on the **laptop**, in the browser.
 
-Not verified: Postman's public pages read on 1 Jan 2027 describe promoting an MCP server on the Postman API Network, but not the exact form for a hosted (remote) server. The steps below stop at the point where the form starts; send us a screenshot of it and we fill in every field.
+Postman has **no submit form** for MCP servers (checked 1 Jan 2027). The route in Postman's own documentation is: a Postman team with a complete public profile, a public workspace, and in it a public collection that contains an MCP request to our URL. Servers of teams that Postman has marked as verified publishers appear in its MCP listing automatically; for other teams Postman's documentation promises no listing, so this placement may show nothing until the team is verified.
 
 1. Open https://www.postman.com and click **Sign Up**; make an account in your name with your AlpineDataWorks email.
 2. When asked, create a team named `AlpineDataWorks`.
-3. Open https://www.postman.com/explore , find the MCP servers section, and look for a button to add or submit a server (address and button name not verified).
-4. Take a screenshot of the form and send it to us. Do not submit yet.
-5. We send back the exact text for each field; paste and submit.
+3. Make the team's profile public and complete: open the team settings, then the team profile; switch the profile to public and fill in every field (name, logo, description, website, support contact) from the table below.
+4. Create a workspace named `AlpineDataWorks Master Source Catalog` and set its visibility to **Public**. Paste the short description into the workspace summary and the long description into its description.
+5. In that workspace click **New**, choose **MCP**, and paste the Server URL from the table below. Click **Connect**: the 9 tools should appear. No key is needed.
+6. Save the request into a new collection named `AlpineDataWorks Master Source Catalog` in the same public workspace.
+7. Send us the address of the public workspace. If a screen does not match a step (Postman's button names were not all read), stop and send a screenshot: we correct the step.
+8. Optional, later: apply for verified-publisher status from the team profile page, so the server appears in Postman's listing automatically.
 
 Fields, ready to paste:
 
