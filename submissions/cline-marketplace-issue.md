@@ -1,5 +1,7 @@
 # Cline MCP Marketplace: submission issue
 
+## What to do
+
 **Who:** the founder, on the **laptop**, in the browser, signed in to GitHub.
 
 1. Open https://github.com/cline/mcp-marketplace/issues/new?template=mcp-server-submission.yml
@@ -21,13 +23,13 @@ Note on the logo: `catalog/logo-400.png` was enlarged from our 256×256 icon. If
 
 AlpineDataWorks Master Source Catalog is a hosted, remote MCP server (Streamable HTTP): nothing to clone, build or run, and no key or environment variable is needed to start.
 
-Why it helps Cline users: when a task needs outside data or a tool, Cline can ask the catalog for a working API, dataset or MCP server instead of recommending one from memory. The catalog holds 100,000+ sources, nearly 80,000 of them MCP servers, and every source has a status from our own dated checks, so a dead source is not presented as working. `catalog_get` returns how to call an API or the settings to connect an MCP server.
+Why it helps Cline users: when a task needs outside data or a tool, Cline can ask the catalog for a working API, dataset or MCP server instead of recommending one from memory. The catalog holds 100,000+ sources, about 80,000 of them MCP servers, each with a dated status from our own checks, so a dead source is not presented as working. `catalog_get` (by id, url or name) returns how to call an API or the settings to connect an MCP server.
 
 - Server URL: `https://catalog.alpinedataworks.com/mcp?from=cline`
 - Transport: Streamable HTTP (`"type": "streamableHttp"`)
 - Install guide for agents: https://github.com/btabiado/adw-mcp/blob/main/catalog/llms-install.md
 - Official MCP Registry name: `com.alpinedataworks/master-source-catalog`
 - 9 tools; the read-only ones are marked read-only.
-- Free use: 5 calls a day with no key; 100 a day with a free email sign-in.
+- Free use: 20 calls a day with no key; 100 a day with a free email sign-in.
 
 ---

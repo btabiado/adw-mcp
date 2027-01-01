@@ -1,5 +1,7 @@
 # Postman: listing fields
 
+## What to do
+
 **Who:** the founder, on the **laptop**, in the browser.
 
 Not verified: Postman's public pages read on 1 Jan 2027 describe promoting an MCP server on the Postman API Network, but not the exact form for a hosted (remote) server. The steps below stop at the point where the form starts; send us a screenshot of it and we fill in every field.
@@ -16,8 +18,8 @@ Fields, ready to paste:
 |---|---|
 | Name | AlpineDataWorks Master Source Catalog |
 | Publisher | AlpineDataWorks |
-| Short description | Find a working API, dataset or MCP server for any task: 100,000+ sources, live-tested and dated. |
-| Long description | A hosted MCP server that finds a working API, dataset or MCP server for a task. The catalog holds 100,000+ sources, nearly 80,000 of them MCP servers, and every source has a status from our own dated checks. `catalog_search` finds sources; `catalog_get` returns the endpoint, whether a key is needed and how to send it, the licence, and the result and date of our last check. Works with no key: 5 calls a day; a free email sign-in gives 100 a day. |
+| Short description | Find a working API, dataset or MCP server for any task: 100,000+ sources, each with a dated status. |
+| Long description | A hosted MCP server that finds a working API, dataset or MCP server for a task. The catalog holds 100,000+ sources, about 80,000 of them MCP servers, each with a dated status from our own checks. `catalog_search` finds sources; `catalog_get` (by id, url or name) returns the endpoint, whether a key is needed and how to send it, the licence, and the result and date of our last check. Works with no key: 20 calls a day; a free email sign-in gives 100 a day. |
 | Server URL | `https://catalog.alpinedataworks.com/mcp?from=postman` |
 | Transport | Streamable HTTP |
 | Authentication | None needed (optional: `Authorization: Bearer <key>`) |

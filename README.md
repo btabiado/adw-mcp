@@ -68,7 +68,7 @@ claude mcp add --transport http alpine-dataworks https://api.alpinedataworks.com
 gemini extensions install https://github.com/btabiado/adw-mcp
 ```
 
-Then run `/mcp auth alpinedataworks` inside Gemini CLI to sign in free with Google or email. The catalog works without signing in (5 calls a day).
+Then run `/mcp auth alpinedataworks` inside Gemini CLI to sign in free with Google or email. The catalog works without signing in (20 calls a day).
 
 **Check it from a terminal**
 

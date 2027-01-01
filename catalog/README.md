@@ -1,6 +1,6 @@
 # AlpineDataWorks Master Source Catalog: MCP server
 
-A hosted MCP server that finds a working API, dataset or MCP server for a task. It searches a catalog of **100,000+ sources**, of which **nearly 80,000 are MCP servers**, and every source has a status from our own dated checks, so an agent can tell a working source from a dead one before it recommends it.
+A hosted MCP server that finds a working API, dataset or MCP server for a task. It searches a catalog of **100,000+ sources**, of which **about 80,000 are MCP servers**, each with a dated status from our own checks, so an agent can tell a working source from a dead one before it recommends it.
 
 It is a remote server: there is nothing to install or run, and it works with no key.
 
@@ -19,7 +19,7 @@ It is a remote server: there is nothing to install or run, and it works with no 
 - The agent is about to **recommend an API or MCP server from memory**: check first that it still works.
 - The user asks **"is X still working?"**, **"does X need a key?"**, **"what is its licence?"** or **"how do I connect X?"**.
 
-The usual path is two calls: `catalog_search` with the need in plain words, then `catalog_get` with the `id` of the row you picked.
+The usual path is two calls: `catalog_search` with the need in plain words, then `catalog_get` with the `id` of the row you picked. If you already know the source, `catalog_get` also takes its `url` or its `name`, with no search first.
 
 A rule you can paste into your agent's instructions:
 
@@ -158,7 +158,7 @@ curl -s https://catalog.alpinedataworks.com/mcp \
 
 ## Free limits
 
-- **No key**: 5 calls a day per IP address. `catalog_stats` is never counted.
+- **No key**: 20 calls a day per IP address. `catalog_stats` is never counted.
 - **Free sign-in with your email** (no card): 100 calls a day. Sign in on the `/oauth/mcp` address, or get a key at https://api.alpinedataworks.com/signup and send it as `Authorization: Bearer <your key>`.
 
 Every answer carries `usage`, which says how many calls are left today. When the limit is reached the answer says so and says how to get more.
@@ -167,15 +167,15 @@ Every answer carries `usage`, which says how many calls are left today. When the
 
 | Tool | What it does | Needs |
 |---|---|---|
-| `catalog_search` | Find APIs, datasets, portals, services and MCP servers for a topic or task; filter by status, kind, access, country | Nothing |
-| `catalog_get` | One source in full: endpoint and docs, whether it needs a key and how to send it, licence, and the result and date of our last check | Nothing |
-| `catalog_index` | Browse the catalog as a plain list by category, country or kind | Nothing |
-| `catalog_stats` | Counts by kind, status and access, and the date of the last update. Never counted | Nothing |
-| `catalog_changes` | What changed, with dates: new sources, sources that went dead, changes of status, access, licence and MCP tools | A key on a paid plan |
-| `catalog_follow` | Follow a source and get an email when it breaks or changes | A key (a free key follows up to 5 sources, for schema changes) |
-| `catalog_unfollow` | Stop following a source | A key |
-| `catalog_follows` | List the sources you follow | A key |
-| `catalog_webhook` | Send your alerts to your own HTTPS URL as well, signed | A key on a paid plan |
+| `catalog_search` | Find data APIs, datasets, open-data portals, services and MCP servers for a topic or task, in a catalog of 100,000+ sources, each with a dated status from our own checks | Nothing |
+| `catalog_get` | Get what you need to use one source: its endpoint and docs, whether it needs a key and how to get and send one, price and free tier, licence, rate limits, and the result and date of our latest live test. Look it up by `id` (from `catalog_search`), by `url` or by `name` | Nothing |
+| `catalog_index` | Browse the catalog as a plain list when there is no search word: every source in a category, a country or of one kind | Nothing |
+| `catalog_stats` | Headline numbers of the catalog: sources by kind, by status and by access, top countries and categories, and the date of the last update. Never counted | Nothing |
+| `catalog_changes` | What changed in the catalog, with dates: new sources, sources that went dead or were retired, and changes of status, access, licence, sign-in, response fields and MCP tool lists | A key on a paid plan |
+| `catalog_follow` | Watch one source and be told when it breaks or changes, by a daily email | A key (a free key follows up to 5 sources, for schema changes) |
+| `catalog_unfollow` | Stop watching one source: it leaves the alerts email and the webhook | A key |
+| `catalog_follows` | List the sources this account watches for alerts, newest first | A key |
+| `catalog_webhook` | Send this account's alerts to your own HTTPS URL as well as by email, signed | A key on a paid plan |
 
 Every tool has a `title` and MCP safety annotations, so clients can auto-approve the read-only ones.
 

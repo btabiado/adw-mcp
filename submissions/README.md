@@ -1,6 +1,6 @@
 # Placement kit: AlpineDataWorks Master Source Catalog MCP server
 
-Ready-to-send texts for the shelves where people pick MCP servers. Nothing here has been sent. Every file starts with who does it and the exact steps.
+Ready-to-send texts for the shelves where people pick MCP servers. Nothing here has been sent. Every file starts with a "What to do" box: who does it, the exact site, where to click and the exact text to paste.
 
 Do them in this order:
 

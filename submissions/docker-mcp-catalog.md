@@ -1,5 +1,7 @@
 # Docker MCP Catalog: pull request to docker/mcp-registry
 
+## What to do
+
 **Who:** the founder, on the **laptop**, in the browser, signed in to GitHub. No Docker, Go or Terminal needed: the three files are ready in [`../docker-mcp/servers/alpinedataworks-catalog/`](../docker-mcp/servers/alpinedataworks-catalog/).
 
 1. Open https://github.com/docker/mcp-registry and click **Fork** (top right), then the green button **Create fork**.
@@ -19,9 +21,9 @@ What Docker's contributing guide asks of a remote server (read 1 Jan 2027): a pu
 
 Adds a remote MCP server entry: `servers/alpinedataworks-catalog`.
 
-- What it does: finds a working API, dataset or MCP server for a task, in a catalog of 100,000+ sources (nearly 80,000 of them MCP servers). Every source has a status from our own dated checks.
+- What it does: finds a working API, dataset or MCP server for a task, in a catalog of 100,000+ sources (about 80,000 of them MCP servers), each with a dated status from our own checks.
 - Endpoint: `https://catalog.alpinedataworks.com/mcp?from=docker` (Streamable HTTP). The `from` tag only counts where calls come from.
-- Authentication: none needed. The server answers with no key; no test credentials are needed for review.
+- Authentication: none needed. The server answers with no key (20 calls a day); no test credentials are needed for review.
 - Files: `server.yaml` (`type: remote`), `tools.json` (`[]`, tools are discovered from the server), `readme.md` (documentation link).
 - Docs: https://github.com/btabiado/adw-mcp/tree/main/catalog
 - Official MCP Registry name: `com.alpinedataworks/master-source-catalog`

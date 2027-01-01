@@ -1,5 +1,7 @@
 # Comment for request #7971 on punkpeye/awesome-remote-mcp-servers
 
+## What to do
+
 **Who:** the founder, on the **laptop**, in the browser, signed in to GitHub.
 
 1. Open https://github.com/punkpeye/awesome-remote-mcp-servers/pull/7971
@@ -15,7 +17,7 @@ Hello, a short note for review. Both checks on this request are green (endpoint-
 
 Both servers are hosted and answer over Streamable HTTP with no key needed to start:
 
-- AlpineDataWorks Master Source Catalog: `https://catalog.alpinedataworks.com/mcp` . It finds a working API, dataset or MCP server for a task, in a catalog of 100,000+ sources (nearly 80,000 of them MCP servers); every source has a status from our own dated checks.
+- AlpineDataWorks Master Source Catalog: `https://catalog.alpinedataworks.com/mcp` . It finds a working API, dataset or MCP server for a task, in a catalog of 100,000+ sources (about 80,000 of them MCP servers), each with a dated status from our own checks.
 - AlpineDataWorks Intelligence Server: `https://api.alpinedataworks.com/mcp`
 
 Both are in the official MCP Registry under `com.alpinedataworks`. Listing files and install instructions: https://github.com/btabiado/adw-mcp

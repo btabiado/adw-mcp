@@ -1,5 +1,7 @@
 # LobeHub MCP Marketplace: listing
 
+## What to do
+
 **Who:** the founder, on the **laptop**: steps 1 and 2 in the browser, steps 3 to 6 in the Terminal (LobeHub publishes through its own command-line tool and a browser sign-in; there is no plain web form for an owner). Needs Node.js 22 or newer on the laptop.
 
 Do this only after registry version 0.1.5 is published and the catalog server shows its new tool texts, so LobeHub reads the final tool list.
@@ -18,7 +20,7 @@ The fields LobeHub reads are in [`../catalog/lhm.plugin.json`](../catalog/lhm.pl
 | identifier | `alpinedataworks-master-source-catalog` (cannot be changed after the first publish) |
 | name | AlpineDataWorks Master Source Catalog |
 | version | 0.1.5 |
-| description | Find a working API, dataset or MCP server for any task: 100,000+ sources, nearly 80,000 of them MCP servers. Every source has a status from our own dated checks. Works with no key. |
+| description | Find a working API, dataset or MCP server for any task: 100,000+ sources, about 80,000 of them MCP servers, each with a dated status from our own checks. Works with no key. |
 | cloudEndpoint | `https://catalog.alpinedataworks.com/mcp?from=lobehub` |
 | homepage | https://github.com/btabiado/adw-mcp/tree/main/catalog |
 | category | `developer` |

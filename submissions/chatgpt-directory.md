@@ -1,5 +1,7 @@
 # ChatGPT directory: submission (on hold, needs the founder's yes)
 
+## What to do
+
 **Who:** the founder, on the **laptop**, in the browser, signed in to the OpenAI Platform. Do not start before the gaps in the checklist below are closed.
 
 1. Open https://platform.openai.com/plugins (the submission portal). Finish **individual or business verification** for the name AlpineDataWorks in the OpenAI Platform dashboard first: an unverified name is rejected.
@@ -38,7 +40,7 @@
 | Field | Value |
 |---|---|
 | Name | AlpineDataWorks Master Source Catalog |
-| Description | Find a working API, dataset or MCP server for any task. A catalog of 100,000+ sources, nearly 80,000 of them MCP servers; every source has a status from our own dated checks. |
+| Description | Find a working API, dataset or MCP server for any task. A catalog of 100,000+ sources, about 80,000 of them MCP servers, each with a dated status from our own checks. |
 | Server URL | `https://catalog.alpinedataworks.com/oauth/mcp?from=chatgpt` |
 | Company URL | https://alpinedataworks.com |
 | Privacy policy URL | https://alpinedataworks.com/legal/privacy |
@@ -58,11 +60,11 @@
 
 | # | Prompt | Expected |
 |---|---|---|
-| 1 | "What is in the Master Source Catalog? How many MCP servers does it list?" | Calls `catalog_stats`. Answers with total sources (100,000+) and the MCP server count (nearly 80,000), with the date of the last update. |
+| 1 | "What is in the Master Source Catalog? How many MCP servers does it list?" | Calls `catalog_stats`. Answers with total sources (100,000+) and the MCP server count (about 80,000), with the date of the last update. |
 | 2 | "Find a working API for air quality data that needs no key." | Calls `catalog_search` (query "air quality", status active, keyless). Lists sources with name, provider, status active and the date of the last check. |
 | 3 | "Find an MCP server for Postgres that I can connect to by URL. Only ones that are tested and working." | Calls `catalog_search` (kind MCP server, status active, remote). Lists MCP servers with their status and check date. |
 | 4 | "Show me the details of the first one: how do I connect it, and when was it last tested?" | Calls `catalog_get` with that row's id. Gives the endpoint or connection settings, whether a key is needed, and status with `checked_at`. |
-| 5 | "Is the OpenAQ API still working, and what is its licence?" | Calls `catalog_search` then `catalog_get`. States the status and the date of the last check, and the licence as recorded; says so plainly if the status is not active. |
+| 5 | "Is the OpenAQ API still working, and what is its licence?" | Calls `catalog_get` with the name (or `catalog_search` first, then `catalog_get` with the id). States the status and the date of the last check, and the licence as recorded; says so plainly if the status is not active. |
 | 6 | "List health data sources from France." | Calls `catalog_index` or `catalog_search` with country FR. Lists sources with status. |
 | 7 | "Which sources am I following?" | Calls `catalog_follows`. With the demo account: the list (or an empty list). |
 

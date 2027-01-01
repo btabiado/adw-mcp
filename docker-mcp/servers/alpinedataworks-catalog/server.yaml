@@ -10,7 +10,7 @@ meta:
     - remote
 about:
   title: AlpineDataWorks Master Source Catalog
-  description: Find a working API, dataset or MCP server for any task. A catalog of 100,000+ sources, nearly 80,000 of them MCP servers. Every source has a status from our own dated checks. Works with no key.
+  description: Find a working API, dataset or MCP server for any task. A catalog of 100,000+ sources, about 80,000 of them MCP servers, each with a dated status from our own checks. Works with no key.
   icon: https://alpinedataworks.com/favicon.png
 remote:
   transport_type: streamable-http
