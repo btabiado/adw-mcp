@@ -2,9 +2,15 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.alpinedataworks/master-source-catalog",
   "title": "AlpineDataWorks Master Source Catalog",
-  "description": "Find 100,000+ data APIs, open-data portals, services and MCP servers: access, status and schemas.",
-  "version": "0.1.4",
+  "description": "Find a working API, dataset or MCP server for any task: 100,000+ sources, each with a dated status.",
+  "version": "0.1.5",
   "websiteUrl": "https://catalog.alpinedataworks.com",
+  "repository": {
+    "url": "https://github.com/btabiado/adw-mcp",
+    "source": "github",
+    "id": "1288194982",
+    "subfolder": "catalog"
+  },
   "icons": [
     {
       "src": "https://alpinedataworks.com/favicon.png",
@@ -21,7 +27,7 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "Optional. With no key: 5 calls a day per IP address, or 10 a day per Claude conversation; at the limit you get a plain message with how to get more. Sign in free (Google or email) on the /oauth/mcp address, or use your own key as 'Bearer adwc_...': a free key (100 a day) from https://api.alpinedataworks.com/signup, or a paid plan for more. catalog_stats needs no key.",
+          "description": "Optional: the server works with no key (20 calls a day per IP address; catalog_stats is never counted). For 100 calls a day, sign in free with your email on the /oauth/mcp address, or send a free key from https://api.alpinedataworks.com/signup as 'Bearer adwc_...'.",
           "isRequired": false,
           "isSecret": true
         }

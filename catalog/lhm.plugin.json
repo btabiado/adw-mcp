@@ -1,0 +1,13 @@
+{
+  "author": "AlpineDataWorks",
+  "authorUrl": "https://alpinedataworks.com",
+  "category": "developer",
+  "cloudEndpoint": "https://catalog.alpinedataworks.com/mcp?from=lobehub",
+  "description": "Find a working API, dataset or MCP server for any task: 100,000+ sources, about 80,000 of them MCP servers, each with a dated status from our own checks. Works with no key.",
+  "homepage": "https://github.com/btabiado/adw-mcp/tree/main/catalog",
+  "icon": "https://alpinedataworks.com/favicon.png",
+  "identifier": "alpinedataworks-master-source-catalog",
+  "name": "AlpineDataWorks Master Source Catalog",
+  "tags": ["api-discovery", "mcp-servers", "open-data", "datasets", "search"],
+  "version": "0.1.5"
+}

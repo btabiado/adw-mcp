@@ -8,6 +8,8 @@ AlpineDataWorks gives any MCP client (Claude Code, Cursor, VS Code, Windsurf, Ch
 
 It is a **hosted, remote server**: there is nothing to install or run.
 
+> **Looking for an API, a dataset or an MCP server?** This repository also holds the listing files of the **AlpineDataWorks Master Source Catalog** MCP server: `https://catalog.alpinedataworks.com/mcp`, no key needed to start. It finds a working source for a task in a catalog of 100,000+ sources, nearly 80,000 of them MCP servers, each with a status from our own dated checks. Install blocks for Claude, Claude Code, Cursor, VS Code, Cline and ChatGPT, example prompts and the tool list: [`catalog/README.md`](./catalog/README.md).
+
 | | |
 |---|---|
 | **Endpoint** | `https://api.alpinedataworks.com/mcp` (Streamable HTTP; 13 starter tools) |
@@ -66,7 +68,7 @@ claude mcp add --transport http alpine-dataworks https://api.alpinedataworks.com
 gemini extensions install https://github.com/btabiado/adw-mcp
 ```
 
-Then run `/mcp auth alpinedataworks` inside Gemini CLI to sign in free with Google or email. The catalog works without signing in (5 calls a day).
+Then run `/mcp auth alpinedataworks` inside Gemini CLI to sign in free with Google or email. The catalog works without signing in (20 calls a day).
 
 **Check it from a terminal**
 

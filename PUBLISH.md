@@ -3,13 +3,13 @@
 This repo holds both listings. Both use the tracked address `?from=registry`, so calls that come from the registry are counted on their own (same server, same sign-in):
 
 - `server.json`: `com.alpinedataworks/adw-intelligence-server` 0.3.17 (api.alpinedataworks.com/mcp). 0.3.15 carries the old "458 data products as 472 MCP tools" text, and 0.3.16 was published on 2026-12-21 at 14:00 UTC from an old template (not this file: it names the retired demo key and marks the header required). 0.3.17 carries the current text (13 starter tools by default, every product via `adw.product`; sign-in optional).
-- `catalog/server.json`: `com.alpinedataworks/master-source-catalog` 0.1.4 (catalog.alpinedataworks.com). 0.1.4 is published (1 Jan 2027, 02:39 UTC) and says 100 a day, the free limit since 31 Dec 2026; 0.1.3 said 25.
+- `catalog/server.json`: `com.alpinedataworks/master-source-catalog` 0.1.5 (catalog.alpinedataworks.com). 0.1.5 is prepared and NOT published yet: it carries the new description ("Find a working API, dataset or MCP server for any task: 100,000+ sources, each with a dated status.") and the `repository` field. Publish it only after the catalog server itself reports 0.1.5 with its new tool texts (see "Before you start"), so the listing and the server agree. 0.1.4 is the published version (1 Jan 2027, 02:39 UTC) and says 100 a day, the free limit since 31 Dec 2026; 0.1.3 said 25.
 
 Published versions can't be changed. Bump the version for every republish.
 
 ## Before you start
 
-1. The product server (`server.json`, 0.3.17) is already published and unchanged: skip step 3. For the catalog, deploy the adw-catalog change that sets the free limit to 100 calls a day and version 0.1.4 (`MCP_SERVER_VERSION` in `src/mcp.ts`).
+1. The product server (`server.json`, 0.3.17) is already published and unchanged: skip step 3. For the catalog, first deploy the adw-catalog change that carries the new instructions and tool texts and sets version 0.1.5 (`MCP_SERVER_VERSION` in `src/mcp.ts`).
 2. Check both servers report the new versions:
    ```bash
    curl -s https://api.alpinedataworks.com/.well-known/mcp.json | grep -o '"version":"[^"]*"' | head -1
