@@ -109,8 +109,8 @@ Utilities and dedicated tools (all callable from `/mcp`; the starter list shows 
 | `adw.community_health_report` | Community Health Report data for a US ZIP, city or state (paid add-on); writes only when you ask for a share link | write (additive) |
 | `adw.feedback` | Lets an agent send feedback about the data | write (additive) |
 | `adw.alerts` | List, follow or unfollow score alerts on your own account | write (unfollow deletes a follow) |
-| `adw.catalog_search` | Search the worldwide master catalog (100,000+ APIs, data portals, services and MCP servers) by words and filters. Free key or sign-in: 25 catalog calls a day |  read-only |
-| `adw.catalog_get` | The full record for one catalog id. Counts toward the same 25 a day |  read-only |
+| `adw.catalog_search` | Search the worldwide master catalog (100,000+ APIs, data portals, services and MCP servers) by words and filters. Free key or sign-in: 100 catalog calls a day |  read-only |
+| `adw.catalog_get` | The full record for one catalog id. Counts toward the same 100 a day |  read-only |
 | `adw.catalog_stats` | Catalog counts by kind, access class and status. Free, no key needed | read-only |
 | `adw.catalog_follow`, `adw.catalog_follows` | Follow a catalog source for the daily alerts email, and list what you follow (paid catalog plans) | write (additive) / read-only |
 | `adw.catalog_unfollow` | Stop following a catalog source (paid catalog plans) | write (deletes a follow) |
@@ -124,7 +124,7 @@ Every tool has a `title` and MCP safety annotations (`readOnlyHint`, plus `destr
 No credits and no card. Everything starts with your email.
 
 - **No key**: 5 free calls a day, plus `tools/list`, `adw.sample` and `adw.catalog_stats`.
-- **For more, a free key or free sign-in** (your email, GitHub or Google): 25 Master Source Catalog calls a day (`adw.catalog_search`, `adw.catalog_get` and index pages together, up to 20 rows a page), the 23 free Data Intelligence products in full, and 10 GeoHealth calls a day.
+- **For more, a free key or free sign-in** (your email, GitHub or Google): 100 Master Source Catalog calls a day (`adw.catalog_search`, `adw.catalog_get` and index pages together, up to 20 rows a page), the 23 free Data Intelligence products in full, and 10 GeoHealth calls a day.
 - **Paid**: catalog Monthly and Yearly plans give more catalog calls; the Data Intelligence products (and GeoHealth beyond the free calls) are a paid add-on to a catalog Yearly plan. Plans and prices are in your user hub: https://api.alpinedataworks.com/hub
 
 When a limit is reached the answer says so and says how to get more.
