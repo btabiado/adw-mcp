@@ -1,0 +1,17 @@
+name: alpinedataworks-catalog
+type: remote
+meta:
+  category: search
+  tags:
+    - search
+    - api-discovery
+    - mcp-servers
+    - open-data
+    - remote
+about:
+  title: AlpineDataWorks Master Source Catalog
+  description: Find a working API, dataset or MCP server for any task. A catalog of 100,000+ sources, nearly 80,000 of them MCP servers. Every source has a status from our own dated checks. Works with no key.
+  icon: https://alpinedataworks.com/favicon.png
+remote:
+  transport_type: streamable-http
+  url: https://catalog.alpinedataworks.com/mcp?from=docker
